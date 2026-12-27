@@ -24,13 +24,14 @@
       "modpacks": [
         {
           "name": "PEAK modpack",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "mods": [
             { "thunderstore": "BepInEx-BepInExPack_PEAK-5.4.75301" },
-            {"thunderstore":"Bananegame-FreeCAM-0.0.2"},
+            {"thunderstore":"AiAeT-PeakSpectatorMode-1.2.2"},
             {"thunderstore":"SisyphusMD-GhostSpectator-0.2.0"},
             {"thunderstore":"glarmer-PEAK_Unlimited-4.0.2"},
-            {"thunderstore":"FakeGameDevelopers-ExtraMouths-1.0.3"}
+            {"thunderstore":"FakeGameDevelopers-ExtraMouths-1.0.3"},
+            {"thunderstore":"xammen-NoMoreGhost4Real-1.1.0"}
           ]
         }
       ]
