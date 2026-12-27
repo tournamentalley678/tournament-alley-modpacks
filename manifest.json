@@ -1,0 +1,39 @@
+{
+  "games": [
+    {
+      "name": "Lethal Company",
+      "steamId": 1966720,
+      "modpacks": [
+        {
+          "name": "Lethal Company modpack",
+          "version": "1.0.0",
+          "mods": [
+            { "thunderstore": "BepInEx-BepInExPack-5.4.2305" },
+            { "thunderstore": "Reiko88-NightTerror-1.0.0" },
+            { "thunderstore": "silhygames-SilhyMoreSuits-1.0.1" },
+            { "thunderstore": "LethalModzz-Its_A_Very_Lethal_Christmas-1.1.0" }
+          ]
+        }
+       
+      ]
+    },
+    {
+      "name":"PEAK",
+      "steamId": 3527290,
+      "poster": "https://ccdn.thunderstore.io/assets/peak/peak-cover-360x480.webp",
+      "modpacks": [
+        {
+          "name": "PEAK modpack",
+          "version": "1.0.0",
+          "mods": [
+            { "thunderstore": "BepInEx-BepInExPack_PEAK-5.4.75301" },
+            {"thunderstore":"Bananegame-FreeCAM-0.0.2"},
+            {"thunderstore":"SisyphusMD-GhostSpectator-0.2.0"},
+            {"thunderstore":"glarmer-PEAK_Unlimited-4.0.2"},
+            {"thunderstore":"FakeGameDevelopers-ExtraMouths-1.0.3"}
+          ]
+        }
+      ]
+    } 
+  ]
+}
