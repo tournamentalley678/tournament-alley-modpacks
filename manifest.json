@@ -24,7 +24,7 @@
       "modpacks": [
         {
           "name": "PEAK modpack",
-          "version": "1.0.0",
+          "version": "1.0.1",
           "mods": [
             { "thunderstore": "BepInEx-BepInExPack_PEAK-5.4.75301" },
             {"thunderstore":"Bananegame-FreeCAM-0.0.2"},
